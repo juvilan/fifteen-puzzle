@@ -8,3 +8,6 @@ npm-debug.log*
 .vite
 coverage
 *.tsbuildinfo
+
+# Serena MCP 로컬 캐시
+.serena/
